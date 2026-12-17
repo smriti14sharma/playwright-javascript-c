@@ -3,7 +3,7 @@ export class InventoryPage {
   constructor(page) {
     this.page = page;
 
-    this.inventoryTitle = page.getByText('Products', { exact: true });
+    this.inventoryTitle = page.getByRole('combobox', { name: 'Sort products' });
     this.cartLink = page.locator('.shopping_cart_link');
     this.cartBadge = page.locator('.shopping_cart_badge');
 
